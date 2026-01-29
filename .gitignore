@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+yolo_env/
+build/
+dist/
+*.exe
+*.spec
